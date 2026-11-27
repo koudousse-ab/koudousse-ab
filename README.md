@@ -2,97 +2,205 @@
 
 # TCHEDRE Koudousse
 
-### Systems & Network Developer | Cybersecurity Enthusiast
+### SYSTEMS · NETWORKS · CYBERSECURITY
 
-<p>
-  <img src="https://img.shields.io/badge/Linux-System%20Administration-black?style=flat-square&logo=linux" />
-  <img src="https://img.shields.io/badge/Networking-Infrastructure-blue?style=flat-square&logo=cisco" />
-  <img src="https://img.shields.io/badge/Cybersecurity-Learning-red?style=flat-square&logo=kalilinux" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=I+secure+systems.;I+administer+infrastructure.;I+build+software.;I+learn+by+doing." alt="Typing animation" />
+
+<br>
+
+<a href="https://koudousse-cv.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-00BFFF?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="https://github.com/koudousse-ab?tab=repositories">
+<img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/koudousse-tchedre-134711397/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
 </div>
 
 ---
 
-```bash
-koudousse@github:~$ whoami
-Systems, Networks & Cybersecurity enthusiast
+<div align="center">
+
+```text
+┌──────────────────────────────────────────────────────────┐
+│  USER     : koudousse-ab                                │
+│  ROLE     : Systems & Network Developer                 │
+│  FOCUS    : Cybersecurity / Infrastructure              │
+│  OS       : Linux                                       │
+│  STATUS   : Learning, building, experimenting           │
+└──────────────────────────────────────────────────────────┘
 ```
 
-## About Me
+</div>
 
-I'm a Computer Science student interested in systems administration, computer networks and cybersecurity.
+## `$ whoami`
 
-I enjoy exploring Linux environments, understanding how infrastructures work and building practical projects to strengthen my technical skills.
+Computer Science student at the University of Kara, specializing in Information Security and Cybersecurity.
 
--  Computer Science student — University of Kara
--  Systems administration & Linux environments
--  Networking & infrastructure
--  Cybersecurity & security fundamentals
--  Python programming
--  System programming with C
+My interests lie in understanding, configuring, maintaining and securing computer systems and networks. I enjoy learning through practical experiments, technical projects and Linux environments.
+
+-  Computer Science & Cybersecurity
+-  Linux System Administration
+-  Networking & Infrastructure
+-  Cybersecurity
+-  Software Development
+-  Python & C
 
 ---
 
-## Technical Interests
+## `$ tech-stack`
 
-| Domain | Areas of Interest |
+<table>
+<tr>
+<td valign="top" width="50%">
+
+### Systems & Infrastructure
+
+<p>
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,kali,docker" />
+</p>
+
+</td>
+
+<td valign="top" width="50%">
+
+### Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,c,php,html,css,js" />
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+
+### Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres" />
+</p>
+
+</td>
+
+<td valign="top">
+
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+</td>
+</tr>
+</table>
+
+---
+
+## `$ areas-of-interest`
+
+| Field | Focus |
 |---|---|
-|  Operating Systems | Linux, Ubuntu, Kali Linux |
-|  Networking | TCP/IP, network diagnostics, network infrastructure |
-|  System Administration | Services, deployment, monitoring, Linux CLI |
-|  Cybersecurity | Security fundamentals, lab environments, security analysis |
-|  Programming | Python, C, PHP, JavaScript |
-|  Databases | MySQL, PostgreSQL |
-|  DevOps Tools | Git, GitHub, Docker |
+|  Systems | Linux, administration, services, deployment |
+|  Networks | TCP/IP, network diagnostics, infrastructure |
+|  Security | Security fundamentals, analysis, security labs |
+|  Programming | Python, C, scripting and applications |
+|  Infrastructure | Docker, deployment, service management |
 
 ---
 
-## Tools & Technologies
+## `$ projects`
+
+Some of my work explores system administration, network infrastructure, cybersecurity and application development.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,kali,python,c,php,html,css,js,mysql,postgres,git,github,docker" />
+<a href="https://github.com/koudousse-ab?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20Projects-View%20Repositories-00BFFF?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+<!-- Replace the repository names below with your actual projects -->
+
+<div align="center">
+
+<a href="https://github.com/koudousse-ab/PROJECT-1">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=koudousse-ab&repo=PROJECT-1&theme=github_dark&hide_border=true" />
+</a>
+
+<a href="https://github.com/koudousse-ab/PROJECT-2">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=koudousse-ab&repo=PROJECT-2&theme=github_dark&hide_border=true" />
+</a>
+
+<a href="https://github.com/koudousse-ab/PROJECT-3">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=koudousse-ab&repo=PROJECT-3&theme=github_dark&hide_border=true" />
+</a>
+
+<a href="https://github.com/koudousse-ab/PROJECT-4">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=koudousse-ab&repo=PROJECT-4&theme=github_dark&hide_border=true" />
+</a>
 
 </div>
 
 ---
 
-## Projects
-
-I use my repositories to document experiments, development projects and technical learning.
-
-- **System Administration** — Linux services, server configurations and deployment.
-- **Networking** — Network configuration, diagnostics and infrastructure experiments.
-- **Cybersecurity Labs** — Technical learning environments and security-related projects.
-- **Python Development** — Scripts, desktop applications and automation.
-
----
-
-## GitHub Activity
+## `$ github-stats`
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=koudousse-ab&show_icons=true&theme=github_dark&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=koudousse-ab&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
 
-<br/>
+<br><br>
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=koudousse-ab&layout=compact&theme=github_dark&hide_border=true" />
 
+<br><br>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=koudousse-ab&theme=github-dark-blue&hide_border=true" />
+
 </div>
 
 ---
 
-## Connect
+## `$ activity`
 
 <div align="center">
+
+![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=koudousse-ab&theme=github-compact&hide_border=true)
+
+</div>
+
+---
+
+## `$ contact`
+
+<div align="center">
+
+ **Portfolio**
+
+<a href="https://koudousse-cv.vercel.app/">
+koudousse-cv.vercel.app
+</a>
+
+<br><br>
+
+ **GitHub**
 
 <a href="https://github.com/koudousse-ab">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
+github.com/koudousse-ab
 </a>
 
+<br><br>
+
+ **LinkedIn**
+
 <a href="https://www.linkedin.com/in/koudousse-tchedre-134711397/">
-<img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin" />
+Connect with me
 </a>
 
 </div>
@@ -101,6 +209,8 @@ I use my repositories to document experiments, development projects and technica
 
 <div align="center">
 
-*Understanding systems. Building skills. Exploring security.*
+```bash
+echo "Building knowledge. Exploring systems. Improving every day."
+```
 
 </div>
