@@ -120,35 +120,24 @@ Some of my work explores system administration, network infrastructure, cybersec
 <div align="center">
 
 <a href="https://github.com/koudousse-ab?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20Projects-View%20Repositories-00BFFF?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Explore%20Projects-View%20Repositories-00BFFF?style=for-the-badge&logo=github" />
 </a>
 
 </div>
 
-<!-- Replace the repository names below with your actual projects -->
+### Featured Projects
 
 <div align="center">
 
-<a href="https://github.com/koudousse-ab/PROJECT-1">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=koudousse-ab&repo=PROJECT-1&theme=github_dark&hide_border=true" />
+<a href="https://github.com/koudousse-ab/">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=koudousse-ab&repo=REPLACE_WITH_PROJECT_1&theme=github_dark&hide_border=true" />
 </a>
 
-<a href="https://github.com/koudousse-ab/PROJECT-2">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=koudousse-ab&repo=PROJECT-2&theme=github_dark&hide_border=true" />
-</a>
-
-<a href="https://github.com/koudousse-ab/PROJECT-3">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=koudousse-ab&repo=PROJECT-3&theme=github_dark&hide_border=true" />
-</a>
-
-<a href="https://github.com/koudousse-ab/PROJECT-4">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=koudousse-ab&repo=PROJECT-4&theme=github_dark&hide_border=true" />
+<a href="https://github.com/koudousse-ab/">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=koudousse-ab&repo=REPLACE_WITH_PROJECT_2&theme=github_dark&hide_border=true" />
 </a>
 
 </div>
-
----
-
 ## `$ github-stats`
 
 <div align="center">
