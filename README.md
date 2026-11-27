@@ -160,7 +160,7 @@ Some of my work explores system administration, network infrastructure, cybersec
 
 <div align="center">
 
-![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=koudousse-ab&theme=github-compact&hide_border=true)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=koudousse-ab&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub Contribution Activity Graph" />
 
 </div>
 
